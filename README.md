@@ -13,3 +13,7 @@
 [Открыть ноутбук 4 для GitHub](dz_high4.ipynb)
 
 [Открыть ноутбук 5 для GitHub](dz_high5.ipynb)
+
+[Открыть ноутбук 6 для GitHub](dz_high6.ipynb)
+
+[Открыть ноутбук 7 для GitHub](dz_high7.ipynb)
